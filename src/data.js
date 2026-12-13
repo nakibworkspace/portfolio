@@ -50,7 +50,7 @@ export const personalInfo = {
 
     // Path to your CV file. Files in `public/` are served at the
     // site root, so just use the filename.
-    cvLink: "/projects/Nakib_Ahmed_cv.pdf",
+    cvLink: "/projects/Nakib_Ahmed_Raj_CV.pdf",
   };
 
 
