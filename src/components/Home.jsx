@@ -103,7 +103,7 @@ export default function Home() {
 
       {/* HEADLINE — now defined in data.js */}
       <p
-        className="mt-7 max-w-2xl text-balance text-xl sm:text-2xl text-fg font-medium leading-snug lift-in"
+        className="mt-7 max-w-4xl text-xl sm:text-2xl text-fg font-medium leading-snug lift-in"
         style={{ animationDelay: `${0.1 + nameChars.length * NAME_STAGGER + 0.25}s` }}
       >
         {personalInfo.headline}
@@ -152,7 +152,7 @@ export default function Home() {
       </div>
 
       {/* OVERVIEW — body-font blurb about me (pixel font was unreadable at body size) */}
-      <div className="mt-8 max-w-2xl mx-auto text-center space-y-3 font-sans text-base sm:text-lg text-fg-dim leading-relaxed">
+      <div className="mt-8 max-w-4xl mx-auto text-center space-y-3 font-sans text-base sm:text-lg text-fg-dim leading-relaxed">
         {overview.map((para, i) => (
           <p key={i} className="lift-in" style={{ animationDelay: `${0.55 + i * 0.08}s` }}>
             {para}
